@@ -71,6 +71,8 @@ include(infra/cmake/beman-install-library.cmake)
 beman_install_library(beman.optional TARGETS beman.optional)
 
 # Coverage
+# The per-version toolchain files name their own gcov; the default one does not.
+set(GCOV_EXECUTABLE "gcov" CACHE STRING "GCOV executable")
 configure_file("cmake/gcovr.cfg.in" gcovr.cfg @ONLY)
 
 add_custom_target(

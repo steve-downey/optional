@@ -1,0 +1,22 @@
+{
+  "name": "beman-optional",
+  "version-semver": "@VERSION@",
+  "description": "C++26 extensions for std::optional",
+  "homepage": "https://github.com/bemanproject/optional",
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ],
+  "features": {
+    "modules": {
+      "description": "Provide beman.optional as a C++ module"
+    }
+  }
+}
