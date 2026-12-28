@@ -47,6 +47,11 @@ repos:
             papers/.*
           )$
 
+  - repo: https://github.com/ptsouchlos/embd-pre-commit
+    rev: v0.5.0
+    hooks:
+      - id: embd-status
+
     # Beman Standard checking via beman-tidy
   - repo: https://github.com/bemanproject/beman-tidy
     rev: v0.5.4
